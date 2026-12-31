@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9c913f9f54cae934da763aa3529346e6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - target: {instanceID: 0}
+  - rb: {instanceID: 0}
+  - visualRoot: {fileID: 1442385530898724300, guid: eec7e43441c992646a5a8afbb3aa08fb, type: 3}
+  - walkAnimator: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

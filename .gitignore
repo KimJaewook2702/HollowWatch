@@ -1,0 +1,17 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Aa]ssets/SPUM/
+/[Aa]ssets/SPUM.meta
+/[Aa]ssets/Map/
+/[Aa]ssets/Map.meta
+/[Aa]ssets/Pixel2DCastleTileset/
+/[Aa]ssets/Pixel2DCastleTileset.meta
+/.vs/
+*.csproj
+*.sln
+*.slnx
